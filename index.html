@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Saneey 🎀</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdeef3;--card:#fff8fa;--pink:#ff7aa8;--red:#e8456b;--soft:#ffd3e2;--ink:#5b2a40;color-scheme:light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Fredoka,system-ui,sans-serif;text-align:center;overflow-x:hidden;
+ padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+.dash{border-top:2px dashed var(--soft);margin:18px 16px}
+img{max-width:100%;height:auto}
+.bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.bg img{position:absolute;top:-80px;mix-blend-mode:multiply;opacity:.85;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(115vh) rotate(25deg)}}
+main{position:relative;z-index:1;max-width:520px;margin:auto;padding:0 18px 90px}
+h1,h2{font-family:Pacifico,cursive;font-weight:400;color:var(--red);margin:.4em 0}
+h1{font-size:2.3rem;line-height:1.25}h2{font-size:1.7rem}
+.pov{font-weight:600;font-size:1.05rem;margin:8px 0}
+.kcard{width:150px;margin:10px auto;background:#fff;border-radius:18px;padding:12px;box-shadow:0 0 40px 10px #ffd3e2}
+.kcard img{width:100%;mix-blend-mode:multiply;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(2deg)}}
+.chip{display:inline-block;background:#fff;border:2px solid var(--soft);border-radius:99px;padding:6px 16px;font-weight:600;margin:4px}
+.letter{position:relative;margin:22px 0;padding:26px 22px 26px 26px;text-align:left;background:
+ repeating-linear-gradient(#fff8fa 0 41px,#f6dbe5 41px 42px);border:1.5px solid var(--soft);border-left:9px solid var(--red);border-radius:20px;
+ box-shadow:0 10px 30px rgba(232,69,107,.12);font-family:Caveat,cursive;font-weight:600;font-size:23px;line-height:42px;min-height:200px}
+.letter .cur{display:inline-block;width:2px;height:1em;background:var(--red);animation:bl .7s steps(1) infinite;vertical-align:middle}
+@keyframes bl{50%{opacity:0}}
+.sign{font-family:Caveat,cursive;font-size:26px;text-align:right;color:var(--red)}
+.bubble{background:#fff;border:3px solid var(--soft);border-radius:24px;padding:14px 18px;min-height:76px;position:relative;margin:16px auto;max-width:340px}
+.bubble:before{content:"";position:absolute;top:-15px;left:50%;margin-left:-10px;border:10px solid transparent;border-bottom-color:var(--soft)}
+button{font:inherit;font-weight:600;background:var(--pink);color:#fff;border:0;border-radius:99px;padding:11px 24px;box-shadow:0 5px 0 var(--red);cursor:pointer}
+button:active{transform:translateY(4px);box-shadow:0 1px 0 var(--red)}
+button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.pol{background:#fff;padding:8px 8px 4px;border-radius:10px;box-shadow:0 6px 16px rgba(232,69,107,.18);transform:rotate(-3deg)}
+.pol:nth-child(even){transform:rotate(3deg)}
+.pol img{width:100%;height:190px;object-fit:cover;border-radius:6px;display:block}
+.pol small{font-family:Caveat,cursive;font-size:20px;display:block;padding:2px 0}
+.strip{height:70px;background:url("cute (7).jpeg") center/auto 100% repeat-x;mix-blend-mode:multiply;opacity:.8;margin:10px -18px}
+.flame{display:inline-block;animation:fl .3s infinite alternate}@keyframes fl{to{transform:scale(1.15) rotate(4deg)}}
+.cut{display:flex;justify-content:center;font-size:5rem}.cut span{transition:transform .8s}
+.cut.on span:first-child{transform:translateX(-24px) rotate(-8deg)}.cut.on span:last-child{transform:translateX(24px) rotate(8deg)}
+#music{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:52px;height:52px;border-radius:50%;padding:0;background:#fff;color:var(--red);border:2px solid var(--red);box-shadow:0 4px 14px rgba(232,69,107,.3);font-size:24px;z-index:30}
+#music.on{animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.heart{position:fixed;bottom:-30px;pointer-events:none;animation:up 3s linear forwards;z-index:40}
+@keyframes up{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+#intro{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;transition:opacity .6s,transform .6s}
+#intro.go{opacity:0;transform:scale(1.15);pointer-events:none}
+#intro img{width:150px;mix-blend-mode:multiply;animation:bob 2s infinite}
+#deliver{position:fixed;inset:0;z-index:45;background:linear-gradient(#cfe9ff 0%,#ffe3ef 60%,#ffc9dc 100%);display:none;overflow:hidden}
+#deliver.show{display:block}
+.cloud{position:absolute;font-size:3rem;opacity:.9;animation:drift 14s linear infinite}
+@keyframes drift{from{transform:translateX(-20vw)}to{transform:translateX(120vw)}}
+.land{position:absolute;bottom:calc(14vh + env(safe-area-inset-bottom,0px));font-weight:600;background:#fff;border:3px solid var(--soft);border-radius:18px;padding:8px 14px}
+.land.uk{left:5%}.land.np{right:5%}
+#flyer{position:absolute;left:6%;top:48%;width:92px;animation:fx 6s linear forwards}
+#flyer .arc{animation:fy 6s ease-in-out forwards}
+#flyer img{width:100%;mix-blend-mode:multiply}
+#flyer .mail{position:absolute;right:-12px;bottom:-10px;font-size:2rem;animation:bob 1s infinite}
+@keyframes fx{to{left:72%}}
+@keyframes fy{0%{transform:translateY(0)}50%{transform:translateY(-22vh)}100%{transform:translateY(8vh)}}
+#dtxt{position:absolute;top:calc(10vh + env(safe-area-inset-top,0px));left:0;right:0;font-family:Pacifico,cursive;font-size:1.6rem;color:var(--red);padding:0 20px}
+#env{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);font-size:6rem;display:none;cursor:pointer;background:none;border:0;box-shadow:none;padding:0;animation:bob 1.2s infinite}
+#env small{display:block;font:600 1rem Fredoka,sans-serif;color:var(--red)}
+.peek{position:fixed;left:-14px;bottom:80px;width:74px;z-index:2;mix-blend-mode:multiply;transform:rotate(14deg);pointer-events:none;opacity:.9}
+.peek.r{left:auto;right:-14px;bottom:150px;transform:rotate(-14deg) scaleX(-1)}
+.squad{display:flex;justify-content:center;gap:6px;align-items:flex-end}
+.squad img{width:23%;mix-blend-mode:multiply;animation:bob 3s ease-in-out infinite}
+.squad img:nth-child(2){animation-delay:.6s}.squad img:nth-child(3){animation-delay:1.2s}.squad img:nth-child(4){animation-delay:1.8s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+
+<div id="intro">
+ <img src="cute (14).jpeg" alt="Hello Kitty with tulips">
+ <h1>For Saneey 💌</h1>
+ <p>A birthday gift sent from the UK 🇬🇧 to Nepal 🇳🇵</p>
+ <button onclick="startAll()">Open your gift 🎀</button>
+ <small>turn your sound on 🔊</small>
+</div>
+
+<div id="deliver">
+ <span class="cloud" style="top:12%;animation-duration:16s">☁️</span><span class="cloud" style="top:30%;animation-duration:22s;animation-delay:-8s">☁️</span><span class="cloud" style="top:20%;animation-duration:28s;animation-delay:-15s">☁️</span>
+ <div id="dtxt">Sending love from the UK…</div>
+ <div class="land uk">🇬🇧 UK</div><div class="land np">🇳🇵 Nepal</div>
+ <div id="flyer"><div class="arc"><img src="cute (11).jpeg" alt="Hello Kitty flying"><span class="mail">💌</span></div></div>
+ <button id="env" onclick="openLetter()" aria-label="Open the letter">💌<small>Tap to open</small></button>
+</div>
+<img class="peek" src="cute (11).jpeg" alt=""><img class="peek r" src="cute (3).jpeg" alt="">
+<div class="bg" id="bg"></div>
+
+<main>
+ <div class="dash"></div>
+ <p class="pov">POV: You're in a long-distance relationship 😭❤️</p>
+ <div class="kcard"><img src="cute (11).jpeg" alt="Hello Kitty"></div>
+ <h1>Happy Birthday, Saneey!</h1>
+ <p><span class="chip">🇬🇧 UK</span><span class="chip">💌 ✈️ 💌</span><span class="chip">🇳🇵 Nepal</span></p>
+
+ <h2>A letter for you 💌</h2>
+ <div class="letter" id="letter"><span id="txt"></span><span class="cur"></span></div>
+ <div class="sign" id="sign" style="opacity:0;transition:opacity 1s"></div>
+
+ <div class="strip"></div>
+
+ <h2>Kitty has a message 🎀</h2>
+ <div class="kcard"><img src="cute (3).jpeg" alt="Hello Kitty in flowers"></div>
+ <div class="bubble" id="bub"></div>
+ <button id="nx" onclick="nextMsg()">Next 💗</button>
+
+ <div class="strip"></div>
+
+ <h2>Our memories 📸</h2>
+ <div class="grid" id="g"></div>
+
+ <div class="strip"></div>
+
+ <h2>Make a wish 🎂</h2>
+ <div id="cake" style="font-size:5rem;min-height:120px">🎂</div>
+ <p id="w">Light the candle first</p>
+ <button id="cb" onclick="cakeStep()">Light the candle 🕯️</button>
+
+ <h2>Kitty squad hugs you 🤗</h2>
+ <div class="squad"><img src="cute (11).jpeg" alt=""><img src="cute (3).jpeg" alt=""><img src="cute (14).jpeg" alt=""><img src="cute (12).jpeg" alt=""></div>
+ <div class="dash"></div>
+ <div class="kcard"><img src="cute (12).jpeg" alt="Hello Kitty with headphones"></div>
+ <p>Press the 🎵 button to play your song.</p>
+ <div class="dash"></div>
+</main>
+
+<button id="music" onclick="toggleMusic()" aria-label="Play or pause music">♪</button>
+<audio id="au" src="music.mp3" loop preload="auto"></audio>
+
+<script>
+/* ============ SETTINGS: EDIT YOUR TEXT HERE ============ */
+var LETTER = "My dear Saneey, happy birthday! I wish I could be there to hug you today, but even with the UK and Nepal between us, my heart is always right next to yours. You are my person, my safe place, and my best friend. You make everything feel more beautiful and worth it. No matter how far apart we are, nobody will ever take your place in my heart. I love you more than words can ever explain.";
+var SIGN = "Forever yours, from the UK 💗";
+var MSGS = [
+ "Hi Saneey! I'm Hello Kitty, and I flew all the way from the UK to Nepal for you! ✈️",
+ "Someone who loves you very much sent me with the biggest hug. 🤗",
+ "He's far away, but he thinks of you every single day. 💭",
+ "Today is your day, so smile, make a wish, and eat lots of cake! 🎂",
+ "Happy Birthday, Saneey! I love you, and so does he. 💗"
+];
+var PHOTOS = ["pic1.jpeg","pic2.jpeg","pic3.jpeg","pic4.jpeg","pic6.jpeg","pic7.jpeg"];
+var CAPTIONS = ["us 💗","forever","my favourite","always","so cute","together"];
+var FALLING = ["cute (1).jpeg","cute (4).jpeg","cute (8).jpeg","cute (9).jpeg","cute (10).jpeg"];
+/* ======================================================== */
+
+var started=false, skip=false;
+function startAll(){
+ if(started)return; started=true;
+ document.getElementById('intro').classList.add('go');
+ hearts(); playMusic(); runDeliver();
+}
+function runDeliver(){
+ var d=document.getElementById('deliver'),t=document.getElementById('dtxt');d.classList.add('show');
+ var steps=[[0,'Sending love from the UK… 🇬🇧'],[1800,'Flying over the clouds ☁️'],[3800,'Landing in Nepal 🇳🇵'],[6200,'Message delivered to Saneey 💌']];
+ steps.forEach(function(s){setTimeout(function(){t.textContent=s[1]},s[0])});
+ setTimeout(function(){document.getElementById('flyer').style.display='none';document.getElementById('env').style.display='block';hearts()},6300);
+}
+function openLetter(){document.getElementById('deliver').style.display='none';hearts();typeLetter()}
+function typeLetter(){
+ var t=document.getElementById('txt'),i=0;
+ (function step(){
+  if(skip||i>=LETTER.length){t.textContent=LETTER;var s=document.getElementById('sign');s.textContent=SIGN;s.style.opacity=1;return}
+  t.textContent=LETTER.slice(0,++i); setTimeout(step,45);
+ })();
+}
+document.getElementById('letter').onclick=function(){skip=true};
+
+var mi=0,b=document.getElementById('bub');
+function say(){b.textContent=MSGS[mi];if(mi==MSGS.length-1)document.getElementById('nx').style.display='none'}
+function nextMsg(){if(mi<MSGS.length-1){mi++;say()}hearts()}
+say();
+
+var g=document.getElementById('g');
+PHOTOS.forEach(function(p,i){g.innerHTML+='<div class="pol"><img src="'+p+'" alt="Memory '+(i+1)+'" onerror="this.style.background=\'#ffd3e2\'"><small>'+CAPTIONS[i%CAPTIONS.length]+'</small></div>'});
+
+var cs=0;
+function cakeStep(){var c=document.getElementById('cake'),w=document.getElementById('w'),bt=document.getElementById('cb');
+ if(cs==0){c.innerHTML='<span class="flame">🕯️</span><br>🎂';w.textContent='Now make a wish…';bt.textContent='Blow the candle 💨'}
+ else if(cs==1){c.textContent='🎂';w.textContent='Your wish is on its way to you ✨';bt.textContent='Cut the cake 🔪';hearts()}
+ else if(cs==2){c.innerHTML='<div class="cut"><span>🍰</span><span>🍰</span></div>';setTimeout(function(){c.firstChild.classList.add('on')},50);w.textContent='Yum! Happy Birthday, Saneey! 🎉';bt.style.display='none';hearts()}
+ cs++}
+
+var au=document.getElementById('au'),mb=document.getElementById('music');
+function playMusic(){au.play().then(function(){mb.classList.add('on')}).catch(function(){})}
+function toggleMusic(){if(au.paused){playMusic()}else{au.pause();mb.classList.remove('on')}}
+
+for(var k=0;k<12;k++){var im=document.createElement('img');im.src=FALLING[k%FALLING.length];
+ im.style.left=(Math.random()*92)+'%';im.style.width=(34+Math.random()*30)+'px';
+ im.style.animationDuration=(12+Math.random()*12)+'s';im.style.animationDelay=(-Math.random()*20)+'s';
+ document.getElementById('bg').appendChild(im)}
+
+function hearts(){for(var i=0;i<22;i++){var s=document.createElement('span');s.className='heart';s.textContent=['💗','🎀','🌸','✨'][i%4];
+ s.style.left=Math.random()*95+'%';s.style.fontSize=(16+Math.random()*20)+'px';s.style.animationDelay=Math.random()+'s';
+ document.body.appendChild(s);setTimeout(function(x){x.remove()},4500,s)}}
+</script></body></html>
